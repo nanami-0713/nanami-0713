@@ -32,23 +32,23 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>7 MODULES ONLINE · 1 COMMITS · 22 EVENTS</sub>
+<sub>7 MODULES ONLINE · 1 COMMITS · 20 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
 | [laya-mlx](/nanami-0713/laya-mlx) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 9 |
 | [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓░░░` | 0 | 6 |
-| [t3code](/nanami-0713/t3code) | `▓▓▓░░░░░░░` | 1 | 2 |
 | [gitblog](/nanami-0713/gitblog) | `▓▓░░░░░░░░` | 0 | 2 |
 | [herdr](/nanami-0713/herdr) | `▓░░░░░░░░░` | 0 | 1 |
 | [Memoh](/nanami-0713/Memoh) | `▓░░░░░░░░░` | 0 | 1 |
+| [oar](/nanami-0713/oar) | `▓░░░░░░░░░` | 0 | 1 |
 
 <details>
 <summary>▚ 1 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [oar](/nanami-0713/oar) | `▓░░░░░░░░░` | 0 | 1 |
+| [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 1 | 0 |
 
 </details>
 <!-- AUTO:activity 结束 -->
