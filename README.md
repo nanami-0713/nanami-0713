@@ -2,6 +2,15 @@
   <img width="880" src="./screen.svg" alt="像素 CRT 屏：nanami 的头像与档案 — NAME NANAMI · BORN 2003 · LANG ZH·EN·TS·RUST · OS MACOS·ANDROID" />
 </p>
 
+<!-- NOW PLAYING：图片由 melvin.band 实时生成（GitHub 会缓存外链图片，约 1 分钟延迟）；点卡片去博客看实时的 -->
+```text
+▛▀▀ NOW PLAYING ▀▀▀▀▀▀▀▜
+```
+
+<p align="center">
+  <a href="https://melvin.band"><img width="880" src="https://melvin.band/api/now-playing/card.svg" alt="NOW PLAYING — 实时同步自 Mac 上正在听的歌" /></a>
+</p>
+
 <!-- AUTO:stats 开始 -->
 ```text
 ▛▀▀ SYSTEM ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▜
