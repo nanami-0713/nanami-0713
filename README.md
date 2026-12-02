@@ -18,7 +18,7 @@
 
 | UNITS | STARS | MAIN GEAR |
 |:-:|:-:|:--|
-| **46** | **288** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×202 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
+| **46** | **289** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×203 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
 
 <sub>LANGS · TypeScript · JavaScript · Python · Swift · Dart · Kotlin</sub>
 <!-- AUTO:stats 结束 -->
@@ -41,30 +41,32 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>14 MODULES ONLINE · 1 COMMITS · 23 EVENTS</sub>
+<sub>16 MODULES ONLINE · 2 COMMITS · 23 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [incipit](/nanami-0713/incipit) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 6 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 6 |
-| [relay-kit](/nanami-0713/relay-kit) | `▓▓░░░░░░░░` | 1 | 0 |
-| [nono](/nanami-0713/nono) | `▓▓░░░░░░░░` | 0 | 1 |
-| [cargo](/nanami-0713/cargo) | `▓▓░░░░░░░░` | 0 | 1 |
-| [GoSonic](/nanami-0713/GoSonic) | `▓▓░░░░░░░░` | 0 | 1 |
+| [incipit](/nanami-0713/incipit) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 8 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓░░░░░░░` | 0 | 2 |
+| [relay-kit](/nanami-0713/relay-kit) | `▓▓▓░░░░░░░` | 2 | 0 |
+| [layerfs](/nanami-0713/layerfs) | `▓░░░░░░░░░` | 0 | 1 |
+| [opendal](/nanami-0713/opendal) | `▓░░░░░░░░░` | 0 | 1 |
+| [nono](/nanami-0713/nono) | `▓░░░░░░░░░` | 0 | 1 |
 
 <details>
-<summary>▚ 8 more modules on standby</summary>
+<summary>▚ 10 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [sparkle](/nanami-0713/sparkle) | `▓▓░░░░░░░░` | 0 | 1 |
-| [Evihcra](/nanami-0713/Evihcra) | `▓▓░░░░░░░░` | 0 | 1 |
-| [impeccable](/nanami-0713/impeccable) | `▓▓░░░░░░░░` | 0 | 1 |
-| [unkernel](/nanami-0713/unkernel) | `▓▓░░░░░░░░` | 0 | 1 |
-| [skill-distill](/nanami-0713/skill-distill) | `▓▓░░░░░░░░` | 0 | 1 |
-| [herdr](/nanami-0713/herdr) | `▓▓░░░░░░░░` | 0 | 1 |
-| [Memoh](/nanami-0713/Memoh) | `▓▓░░░░░░░░` | 0 | 1 |
-| [oar](/nanami-0713/oar) | `▓▓░░░░░░░░` | 0 | 1 |
+| [cargo](/nanami-0713/cargo) | `▓░░░░░░░░░` | 0 | 1 |
+| [GoSonic](/nanami-0713/GoSonic) | `▓░░░░░░░░░` | 0 | 1 |
+| [sparkle](/nanami-0713/sparkle) | `▓░░░░░░░░░` | 0 | 1 |
+| [Evihcra](/nanami-0713/Evihcra) | `▓░░░░░░░░░` | 0 | 1 |
+| [impeccable](/nanami-0713/impeccable) | `▓░░░░░░░░░` | 0 | 1 |
+| [unkernel](/nanami-0713/unkernel) | `▓░░░░░░░░░` | 0 | 1 |
+| [skill-distill](/nanami-0713/skill-distill) | `▓░░░░░░░░░` | 0 | 1 |
+| [herdr](/nanami-0713/herdr) | `▓░░░░░░░░░` | 0 | 1 |
+| [Memoh](/nanami-0713/Memoh) | `▓░░░░░░░░░` | 0 | 1 |
+| [oar](/nanami-0713/oar) | `▓░░░░░░░░░` | 0 | 1 |
 
 </details>
 <!-- AUTO:activity 结束 -->
