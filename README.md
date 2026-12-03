@@ -41,14 +41,14 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>16 MODULES ONLINE · 2 COMMITS · 23 EVENTS</sub>
+<sub>16 MODULES ONLINE · 2 COMMITS · 41 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [incipit](/nanami-0713/incipit) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 8 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓░░░░░░░` | 0 | 2 |
-| [relay-kit](/nanami-0713/relay-kit) | `▓▓▓░░░░░░░` | 2 | 0 |
-| [layerfs](/nanami-0713/layerfs) | `▓░░░░░░░░░` | 0 | 1 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 16 |
+| [incipit](/nanami-0713/incipit) | `▓▓▓▓▓░░░░░` | 0 | 8 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓░░░░░░░` | 0 | 5 |
+| [relay-kit](/nanami-0713/relay-kit) | `▓░░░░░░░░░` | 2 | 0 |
 | [opendal](/nanami-0713/opendal) | `▓░░░░░░░░░` | 0 | 1 |
 | [nono](/nanami-0713/nono) | `▓░░░░░░░░░` | 0 | 1 |
 
