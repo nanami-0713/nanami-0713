@@ -41,22 +41,23 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>14 MODULES ONLINE · 5 COMMITS · 46 EVENTS</sub>
+<sub>15 MODULES ONLINE · 5 COMMITS · 55 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 2 | 24 |
-| [incipit](/nanami-0713/incipit) | `▓▓▓░░░░░░░` | 0 | 8 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓░░░░░░░░` | 0 | 5 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 2 | 32 |
+| [incipit](/nanami-0713/incipit) | `▓▓░░░░░░░░` | 0 | 8 |
+| [asyncband](/nanami-0713/asyncband) | `▓░░░░░░░░░` | 0 | 5 |
 | [relay-kit](/nanami-0713/relay-kit) | `▓░░░░░░░░░` | 2 | 0 |
+| [gitblog](/nanami-0713/gitblog) | `▓░░░░░░░░░` | 0 | 1 |
 | [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 1 | 0 |
-| [opendal](/nanami-0713/opendal) | `▓░░░░░░░░░` | 0 | 1 |
 
 <details>
-<summary>▚ 8 more modules on standby</summary>
+<summary>▚ 9 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
+| [opendal](/nanami-0713/opendal) | `▓░░░░░░░░░` | 0 | 1 |
 | [nono](/nanami-0713/nono) | `▓░░░░░░░░░` | 0 | 1 |
 | [cargo](/nanami-0713/cargo) | `▓░░░░░░░░░` | 0 | 1 |
 | [GoSonic](/nanami-0713/GoSonic) | `▓░░░░░░░░░` | 0 | 1 |
