@@ -41,23 +41,13 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>7 MODULES ONLINE · 4 COMMITS · 86 EVENTS</sub>
+<sub>5 MODULES ONLINE · 4 COMMITS · 85 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 73 |
-| [asyncband](/nanami-0713/asyncband) | `▓░░░░░░░░░` | 0 | 5 |
-| [incipit](/nanami-0713/incipit) | `▓░░░░░░░░░` | 0 | 4 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 2 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 75 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 7 |
+| [asyncband](/nanami-0713/asyncband) | `▓░░░░░░░░░` | 0 | 2 |
 | [gitblog](/nanami-0713/gitblog) | `▓░░░░░░░░░` | 0 | 1 |
 | [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 1 | 0 |
-
-<details>
-<summary>▚ 1 more modules on standby</summary>
-
-| MODULE | POWER | CMT | EVT |
-|:--|:--|:-:|:-:|
-| [opendal](/nanami-0713/opendal) | `▓░░░░░░░░░` | 0 | 1 |
-
-</details>
 <!-- AUTO:activity 结束 -->
