@@ -41,13 +41,13 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>8 MODULES ONLINE · 3 COMMITS · 43 EVENTS</sub>
+<sub>8 MODULES ONLINE · 3 COMMITS · 32 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 28 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓▓░░░░░░░░` | 0 | 7 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓░░░░░░░░` | 1 | 4 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 17 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓▓▓▓░░░░░░` | 0 | 7 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓░░░░░░░` | 1 | 4 |
 | [gitblog](/nanami-0713/gitblog) | `▓░░░░░░░░░` | 0 | 1 |
 | [ryos](/nanami-0713/ryos) | `▓░░░░░░░░░` | 0 | 1 |
 | [xinrui-z.github.io](/nanami-0713/xinrui-z.github.io) | `▓░░░░░░░░░` | 0 | 1 |
