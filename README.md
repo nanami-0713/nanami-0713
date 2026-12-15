@@ -41,24 +41,25 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>8 MODULES ONLINE · 3 COMMITS · 32 EVENTS</sub>
+<sub>9 MODULES ONLINE · 2 COMMITS · 16 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 17 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓▓▓▓░░░░░░` | 0 | 7 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓░░░░░░░` | 1 | 4 |
-| [gitblog](/nanami-0713/gitblog) | `▓░░░░░░░░░` | 0 | 1 |
-| [ryos](/nanami-0713/ryos) | `▓░░░░░░░░░` | 0 | 1 |
-| [xinrui-z.github.io](/nanami-0713/xinrui-z.github.io) | `▓░░░░░░░░░` | 0 | 1 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 4 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 5 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓░░░░░░` | 1 | 1 |
+| [nsh](/nanami-0713/nsh) | `▓▓░░░░░░░░` | 0 | 1 |
+| [eta](/nanami-0713/eta) | `▓▓░░░░░░░░` | 0 | 1 |
+| [gitblog](/nanami-0713/gitblog) | `▓▓░░░░░░░░` | 0 | 1 |
 
 <details>
-<summary>▚ 2 more modules on standby</summary>
+<summary>▚ 3 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [omarchy-web](/nanami-0713/omarchy-web) | `▓░░░░░░░░░` | 0 | 1 |
-| [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 1 | 0 |
+| [ryos](/nanami-0713/ryos) | `▓▓░░░░░░░░` | 0 | 1 |
+| [xinrui-z.github.io](/nanami-0713/xinrui-z.github.io) | `▓▓░░░░░░░░` | 0 | 1 |
+| [omarchy-web](/nanami-0713/omarchy-web) | `▓▓░░░░░░░░` | 0 | 1 |
 
 </details>
 <!-- AUTO:activity 结束 -->
