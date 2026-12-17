@@ -18,7 +18,7 @@
 
 | UNITS | STARS | MAIN GEAR |
 |:-:|:-:|:--|
-| **46** | **289** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×203 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
+| **46** | **288** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×202 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
 
 <sub>LANGS · TypeScript · JavaScript · Python · Swift · Dart · Kotlin</sub>
 <!-- AUTO:stats 结束 -->
@@ -41,24 +41,24 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>8 MODULES ONLINE · 1 COMMITS · 10 EVENTS</sub>
+<sub>8 MODULES ONLINE · 0 COMMITS · 8 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 3 |
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓░░░░░░░` | 0 | 1 |
-| [nsh](/nanami-0713/nsh) | `▓▓▓░░░░░░░` | 0 | 1 |
-| [eta](/nanami-0713/eta) | `▓▓▓░░░░░░░` | 0 | 1 |
-| [gitblog](/nanami-0713/gitblog) | `▓▓▓░░░░░░░` | 0 | 1 |
-| [ryos](/nanami-0713/ryos) | `▓▓▓░░░░░░░` | 0 | 1 |
+| [nanobot](/nanami-0713/nanobot) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [nsh](/nanami-0713/nsh) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [eta](/nanami-0713/eta) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [gitblog](/nanami-0713/gitblog) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [ryos](/nanami-0713/ryos) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
 
 <details>
 <summary>▚ 2 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [xinrui-z.github.io](/nanami-0713/xinrui-z.github.io) | `▓▓▓░░░░░░░` | 0 | 1 |
-| [omarchy-web](/nanami-0713/omarchy-web) | `▓▓▓░░░░░░░` | 0 | 1 |
+| [xinrui-z.github.io](/nanami-0713/xinrui-z.github.io) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
+| [omarchy-web](/nanami-0713/omarchy-web) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 1 |
 
 </details>
 <!-- AUTO:activity 结束 -->
