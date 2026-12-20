@@ -20,7 +20,7 @@
 |:-:|:-:|:--|
 | **47** | **288** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×202 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
 
-<sub>LANGS · TypeScript · JavaScript · Python · Swift · Dart · Kotlin</sub>
+<sub>LANGS · TypeScript · JavaScript · Python · Rust · Swift · Dart</sub>
 <!-- AUTO:stats 结束 -->
 
 <!-- AUTO:releases 开始 -->
@@ -41,12 +41,13 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>5 MODULES ONLINE · 0 COMMITS · 19 EVENTS</sub>
+<sub>6 MODULES ONLINE · 2 COMMITS · 34 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 0 | 13 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓▓░░░░░░░░` | 0 | 3 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 2 | 26 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 4 |
+| [rattle](/nanami-0713/rattle) | `▓░░░░░░░░░` | 0 | 1 |
 | [nanobot](/nanami-0713/nanobot) | `▓░░░░░░░░░` | 0 | 1 |
 | [nsh](/nanami-0713/nsh) | `▓░░░░░░░░░` | 0 | 1 |
 | [eta](/nanami-0713/eta) | `▓░░░░░░░░░` | 0 | 1 |
