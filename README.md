@@ -41,14 +41,24 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>6 MODULES ONLINE · 3 COMMITS · 50 EVENTS</sub>
+<sub>8 MODULES ONLINE · 3 COMMITS · 56 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 42 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 46 |
 | [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 4 |
 | [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 0 | 1 |
+| [hybridbox](/nanami-0713/hybridbox) | `▓░░░░░░░░░` | 0 | 1 |
+| [Bowl](/nanami-0713/Bowl) | `▓░░░░░░░░░` | 0 | 1 |
 | [dsh-cloudflare](/nanami-0713/dsh-cloudflare) | `▓░░░░░░░░░` | 0 | 1 |
+
+<details>
+<summary>▚ 2 more modules on standby</summary>
+
+| MODULE | POWER | CMT | EVT |
+|:--|:--|:-:|:-:|
 | [rattle](/nanami-0713/rattle) | `▓░░░░░░░░░` | 0 | 1 |
 | [nanobot](/nanami-0713/nanobot) | `▓░░░░░░░░░` | 0 | 1 |
+
+</details>
 <!-- AUTO:activity 结束 -->
