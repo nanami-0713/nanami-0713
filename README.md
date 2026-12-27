@@ -18,7 +18,7 @@
 
 | UNITS | STARS | MAIN GEAR |
 |:-:|:-:|:--|
-| **47** | **287** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×201 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
+| **48** | **287** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×201 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
 
 <sub>LANGS · TypeScript · JavaScript · Python · Rust · Swift · Dart</sub>
 <!-- AUTO:stats 结束 -->
@@ -41,25 +41,25 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>9 MODULES ONLINE · 5 COMMITS · 66 EVENTS</sub>
+<sub>9 MODULES ONLINE · 4 COMMITS · 58 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 2 | 38 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓░░░░` | 3 | 20 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 2 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 31 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓░░░` | 3 | 20 |
 | [t3code](/nanami-0713/t3code) | `▓░░░░░░░░░` | 0 | 1 |
+| [running_page](/nanami-0713/running_page) | `▓░░░░░░░░░` | 0 | 1 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 1 |
 | [alma](/nanami-0713/alma) | `▓░░░░░░░░░` | 0 | 1 |
-| [hybridbox](/nanami-0713/hybridbox) | `▓░░░░░░░░░` | 0 | 1 |
 
 <details>
 <summary>▚ 3 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
+| [hybridbox](/nanami-0713/hybridbox) | `▓░░░░░░░░░` | 0 | 1 |
 | [Bowl](/nanami-0713/Bowl) | `▓░░░░░░░░░` | 0 | 1 |
 | [dsh-cloudflare](/nanami-0713/dsh-cloudflare) | `▓░░░░░░░░░` | 0 | 1 |
-| [rattle](/nanami-0713/rattle) | `▓░░░░░░░░░` | 0 | 1 |
 
 </details>
 <!-- AUTO:activity 结束 -->
