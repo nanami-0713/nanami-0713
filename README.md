@@ -41,12 +41,12 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>8 MODULES ONLINE · 6 COMMITS · 60 EVENTS</sub>
+<sub>8 MODULES ONLINE · 6 COMMITS · 62 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 2 | 27 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 25 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 29 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓░░` | 2 | 25 |
 | [running_page](/nanami-0713/running_page) | `▓░░░░░░░░░` | 1 | 1 |
 | [asyncband-site](/nanami-0713/asyncband-site) | `▓░░░░░░░░░` | 0 | 2 |
 | [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 2 |
