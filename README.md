@@ -41,24 +41,23 @@
 ▛▀▀ ACTIVITY·7D ▀▀▀▀▀▀▀▀▜
 ```
 
-<sub>8 MODULES ONLINE · 6 COMMITS · 62 EVENTS</sub>
+<sub>7 MODULES ONLINE · 5 COMMITS · 74 EVENTS</sub>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓▓` | 3 | 29 |
-| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓░░` | 2 | 25 |
+| [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 34 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓░` | 3 | 29 |
+| [asyncband-site](/nanami-0713/asyncband-site) | `▓░░░░░░░░░` | 0 | 4 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 3 |
+| [alma](/nanami-0713/alma) | `▓░░░░░░░░░` | 0 | 2 |
 | [running_page](/nanami-0713/running_page) | `▓░░░░░░░░░` | 1 | 1 |
-| [asyncband-site](/nanami-0713/asyncband-site) | `▓░░░░░░░░░` | 0 | 2 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 2 |
-| [alma](/nanami-0713/alma) | `▓░░░░░░░░░` | 0 | 1 |
 
 <details>
-<summary>▚ 2 more modules on standby</summary>
+<summary>▚ 1 more modules on standby</summary>
 
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
-| [hybridbox](/nanami-0713/hybridbox) | `▓░░░░░░░░░` | 0 | 1 |
-| [Bowl](/nanami-0713/Bowl) | `▓░░░░░░░░░` | 0 | 1 |
+| [apple-cross-action](/nanami-0713/apple-cross-action) | `▓░░░░░░░░░` | 0 | 1 |
 
 </details>
 <!-- AUTO:activity 结束 -->
