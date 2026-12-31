@@ -18,7 +18,7 @@
 
 | UNITS | STARS | MAIN GEAR |
 |:-:|:-:|:--|
-| **48** | **287** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×201 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
+| **48** | **288** | [relay-kit](https://github.com/nanami-0713/relay-kit) ×202 · [alma-android](https://github.com/nanami-0713/alma-android) ×58 · [t3code](https://github.com/nanami-0713/t3code) ×9 |
 
 <sub>LANGS · TypeScript · JavaScript · Python · Rust · Swift · Dart</sub>
 <!-- AUTO:stats 结束 -->
@@ -46,9 +46,9 @@
 | MODULE | POWER | CMT | EVT |
 |:--|:--|:-:|:-:|
 | [layerfs](/nanami-0713/layerfs) | `▓▓▓▓▓▓▓▓▓▓` | 1 | 34 |
-| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓░` | 3 | 29 |
+| [asyncband](/nanami-0713/asyncband) | `▓▓▓▓▓▓▓▓▓░` | 3 | 28 |
+| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 4 |
 | [asyncband-site](/nanami-0713/asyncband-site) | `▓░░░░░░░░░` | 0 | 4 |
-| [layerfs-project](/nanami-0713/layerfs-project) | `▓░░░░░░░░░` | 0 | 3 |
 | [alma](/nanami-0713/alma) | `▓░░░░░░░░░` | 0 | 2 |
 | [running_page](/nanami-0713/running_page) | `▓░░░░░░░░░` | 1 | 1 |
 
